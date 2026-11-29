@@ -69,7 +69,7 @@ else
 
 	if($post_id > 0)
 	{
-		$wpdb->query($wpdb->prepare("UPDATE ".$wpdb->posts." SET post_status = %s WHERE ID = '%d'", $status, $post_id));
+		$wpdb->query($wpdb->prepare("UPDATE ".$wpdb->posts." SET post_status = %s AND post_password = '' WHERE ID = '%d'", $status, $post_id));
 
 		if($wpdb->rows_affected == 1)
 		{

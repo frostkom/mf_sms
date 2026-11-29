@@ -60,7 +60,7 @@ switch($type_action)
 			{
 				if(!in_array($r->post_title, $json_output))
 				{
-					$json_output[] = $r->post_title;
+					$json_output[] = esc_attr($r->post_title);
 				}
 			}
 
