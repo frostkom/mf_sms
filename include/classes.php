@@ -2,14 +2,14 @@
 
 class mf_sms
 {
-	var $post_type = __CLASS__;
-	var $meta_prefix = "";
-	var $message_type = 'sms';
-	var $chars_double = array("|", "^", "€", "{", "}", "[", "~", "]", "\\");
-	var $chars_limit_single = 0;
-	var $chars_limit_multiple = 0;
-	var $sms_limit = 0;
-	var $sms_price = 0;
+	public $post_type = __CLASS__;
+	public $meta_prefix = "";
+	public $message_type = 'sms';
+	public $chars_double = array("|", "^", "€", "{", "}", "[", "~", "]", "\\");
+	public $chars_limit_single = 0;
+	public $chars_limit_multiple = 0;
+	public $sms_limit = 0;
+	public $sms_price = 0;
 
 	function __construct()
 	{
